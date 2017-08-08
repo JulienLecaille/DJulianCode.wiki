@@ -3,6 +3,9 @@ Rencontre au Centre de ressources numériques à Templeuve le 13 Juillet
 
 Présents : Hervé Foutry, Julien Lecaille, Christian Mahieu, Frédéric Gautier
 
++ Entretien avec la région
+-> Création d'un comité de pilotage
+
 + Echanges téléphoniques le 8 Août avec Hervé Foutry, Julien Lecaille & Simon Sarazin
 
 Du côté ANIS
@@ -65,4 +68,6 @@ Il existe déjà un certain nombre d'outils de visibilité pour les initiatives 
 
 
 Point ANIS Hackathon Mardi 22 Août
+
+:::> Comment faire passer l'info / les réflexions à la communauté
 
