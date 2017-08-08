@@ -1,0 +1,68 @@
+
+Rencontre au Centre de ressources numériques à Templeuve le 13 Juillet
+
+Présents : Hervé Foutry, Julien Lecaille, Christian Mahieu, Frédéric Gautier
+
++ Echanges téléphoniques le 8 Août avec Hervé Foutry, Julien Lecaille & Simon Sarazin
+
+Du côté ANIS
+
+L'association ANIS est un pied de réseau qui soutient différent collectifs - en particulier un collectif des tiers lieux de la région - mais ne se substitue pas aux communautés, ne parle pas en leur nom et n'engage jamais aucune communauté à quoi que ce soit. L'implication des collectifs se discute au sein des collectifs eux-mêmes
+
+L'association ANIS est pôle interrégional de médiation numérique, et possède une expertise qu'elle partage librement quand elle est sollicité pour intervenir et/ou donner son avis; elle mène par ailleurs un projet de création d'un réseau contributif de la médiation numérique dans les Hauts de France
+
+L'association ANIS n'intervient pas comme prestataire dans la programmation ou l'animation d'événement. Elle peut par contre, éventuellement produire de la documentation.
+
+Le temps contributif de l'ANIS est un temps plutôt dédié à la gestion de l'association elle-même, pas directement aux projets ni aux collectifs (le travail sur ces sujets doit donc se faire à un autre moment que durant le temps contributif, comme pour le temps Roumics qui vient à la suite du temps contributif)
+
+Les Roumics des 17-18 Novembre sont un temps important pour ANIS qui va mobiliser beaucoup d'énergie et d'implication contributive
+
+Du côté Semaine du Numérique Pévèle Carembault
+
+
+Cette semaine est une initiative de la Communauté de communes Pévèle Carembault avec le soutien de la Région
+
+Les grandes lignes du programme de cette semaine (qui débute après les Roumics)
+
+Lundi 20 : Modernisation de l'action publique / Sécurité
+Mardi 21 : Tiers lieux en milieu rural (au siège de Région)
+Mercredi 22 : Digitalisation des services
+Jeudi 23  & Vendredi 24 : la transition dans les écoles
+Samedi 25 & Dimanche 26 : Hackathon (Lycée de Genech) 
+
+
+Le Mardi 21 : la thématique "tiers lieux en milieu rural" sera traitée sous la forme d'une rencontre à l'Hôtel de région, qui aura lieu en même temps qu'un atelier d'accompagnement de POP sur la question des tiers lieux. La question de la mobilisation d'acteurs des Tiers lieux (en tant qu'expert, en tant que communauté, en tant que contributeurs, en tant que porteurs de projets ?) reste ouverte
+
+Les Samedi 25 et Dimanche 26 : Hackathon
+
+C'est un projet INS'pir 
+L’objectif principal est de faire émerger une application web donnant de la visibilité à tous les lieux ouverts innovants de la région et rendre accessible leurs offres de services aux publics.
+
+Les organisateurs cherchent à mobiliser des profils : chef de projet, acteurs de terrain, utilisateurs, développeurs, designers afin de faire émerger une application durant ce week-end (source : dossier INS'pir)
+
+
+Connexions possibles
+
+/ Frédéric (pour CLX), Hervé, Julien et Christian sont membres de l'ANIS et peuvent créer des temps ANIS spécifiques pour discuter au sein de l'association de cette semaine du numérique; on peut examiner ensemble un peu plus finement quelles ressources ANIS pourraient être mutualisées et sous quelles conditions
+
+/ Rencontre Semaine du Numérique avec la région  Hauts de France le 31 Juillet à 14h  qui peut être ouverte à des membres de l'ANIS qui le souhaiteraient
+
+/ l'ANIS peut apporter des conseils en matière de budget contributif et de relation de réciprocité (un travail sur des "contrats de réciprocité" est d'ailleurs en cours avec POP)
+
+/ ​la semaine du numérique recherche un prestataire pour l'animation de son Hackathon ; l'ANIS peut assurer une publicité à cette recherche de devis (un groupement d'indépendants peut fournir un devis)-> Réponse avant mi-septembre
+
+/ une place peut être faite aux questions des tiers lieux en milieu rural et à la semaine du numérique lors des Roumics, sous forme de stand/ateliers
+
+/ l'ANIS peut par ailleurs participer contribuer directement à la préparation, l'animation, et la valorisation des suites de l'ensemble de la semaine dans son rôle de pôle interrégional de médiation numérique (notamment en intégrant cela avec le travail en cours avec l'Agence du numérique)
+
+
+
+​Points de vigilance relevés​
+
+Il existe déjà une communauté Tiers Lieux soutenue par l'ANIS, avec sa dynamique propre et son calendrier. L'implication de cette communauté dans des événements/actions/définition de besoins doit se faire au niveau de la communauté elle-même
+
+Il existe déjà un certain nombre d'outils de visibilité pour les initiatives innovantes; il est important d'évaluer au mieux l'existant et de continuer à vérifier la pertinence des besoins durant la préparation du hackathon
+
+
+Point ANIS Hackathon Mardi 22 Août
+
