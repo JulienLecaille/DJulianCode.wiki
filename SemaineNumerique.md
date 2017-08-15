@@ -56,11 +56,9 @@ La région serait intéressée pour mettre en place un comité de pilotage débu
 
 / Frédéric (pour CLX), Hervé, Julien et Christian sont membres de l'ANIS et peuvent créer des temps ANIS spécifiques pour discuter au sein de l'association de cette semaine du numérique; on peut examiner ensemble un peu plus finement quelles ressources ANIS pourraient être mutualisées et sous quelles conditions
 
-/ Rencontre Semaine du Numérique avec la région  Hauts de France le 31 Juillet à 14h  qui peut être ouverte à des membres de l'ANIS qui le souhaiteraient
-
 / l'ANIS peut apporter des conseils en matière de budget contributif et de relation de réciprocité (un travail sur des "contrats de réciprocité" est d'ailleurs en cours avec POP)
 
-/ ​la semaine du numérique recherche un prestataire pour l'animation de son Hackathon ; l'ANIS peut assurer une publicité à cette recherche de devis (un groupement d'indépendants peut fournir un devis)-> Réponse avant mi-septembre
+/ ​la semaine du numérique recherche un prestataire pour l'animation de son Hackathon ; l'ANIS peut assurer une publicité à cette recherche de devis (un groupement d'indépendants peut fournir un devis)-> **Réponse avant mi-septembre au plus tard**
 
 / une place peut être faite aux questions des tiers lieux en milieu rural et à la semaine du numérique lors des Roumics, sous forme de stand/ateliers
 
