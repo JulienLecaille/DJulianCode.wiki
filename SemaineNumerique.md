@@ -32,11 +32,11 @@ Cette semaine est une initiative de la Communauté de communes Pévèle Carembau
 
 Les grandes lignes du programme de cette semaine (qui débute après les Roumics)
 
-Lundi 20 : Modernisation de l'action publique / Sécurité
-Mardi 21 : Tiers lieux en milieu rural (au siège de Région)
-Mercredi 22 : Digitalisation des services
-Jeudi 23  & Vendredi 24 : la transition dans les écoles
-Samedi 25 & Dimanche 26 : Hackathon (Lycée de Genech) 
+* Lundi 20 : Modernisation de l'action publique / Sécurité
+* Mardi 21 : Tiers lieux en milieu rural (au siège de Région)
+* Mercredi 22 : Digitalisation des services
+* Jeudi 23  & Vendredi 24 : la transition dans les écoles
+* Samedi 25 & Dimanche 26 : Hackathon (Lycée de Genech) 
 
 
 Le Mardi 21 : la thématique "tiers lieux en milieu rural" sera traitée sous la forme d'une rencontre à l'Hôtel de région, qui aura lieu en même temps qu'un atelier d'accompagnement de POP sur la question des tiers lieux. La question de la mobilisation d'acteurs des Tiers lieux (en tant qu'expert, en tant que communauté, en tant que contributeurs, en tant que porteurs de projets ?) reste ouverte
@@ -72,8 +72,13 @@ Il existe déjà une communauté Tiers Lieux soutenue par l'ANIS, avec sa dynami
 
 Il existe déjà un certain nombre d'outils de visibilité pour les initiatives innovantes; il est important d'évaluer au mieux l'existant et de continuer à vérifier la pertinence des besoins durant la préparation du hackathon
 
-
-# Point ANIS Hackathon Mardi 22 Août
-
 :::> Comment faire passer l'info / les réflexions à la communauté
+
+
+# Calendrier 
+
+* Point ANIS Hackathon Mardi 22 Août
+* Comité de pilotage avec la région Hauts de France début septembre
+* Dernier délai pour répondre au devis d'organisation du Hackathon mi-septembre
+
 
