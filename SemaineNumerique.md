@@ -25,8 +25,9 @@ Le temps contributif de l'ANIS est un temps plutôt dédié à la gestion de l'a
 
 Les Roumics des 17-18 Novembre sont un temps important pour ANIS qui va mobiliser beaucoup d'énergie et d'implication contributive
 
-# Du côté Semaine du Numérique Pévèle Carembault
+Une fois qu'on aura échangé sur les enjeux au sein de l'association, il faudra transmettre de manière efficace au sein de la communauté Tiers Lieux elle même...
 
+# Du côté Semaine du Numérique Pévèle Carembault
 
 Cette semaine est une initiative de la Communauté de communes Pévèle Carembault avec le soutien de la Région
 
@@ -39,16 +40,18 @@ Les grandes lignes du programme de cette semaine (qui débute après les Roumics
 * Samedi 25 & Dimanche 26 : Hackathon (Lycée de Genech) 
 
 
-Le Mardi 21 : la thématique "tiers lieux en milieu rural" sera traitée sous la forme d'une rencontre à l'Hôtel de région, qui aura lieu en même temps qu'un atelier d'accompagnement de POP sur la question des tiers lieux. La question de la mobilisation d'acteurs des Tiers lieux (en tant qu'expert, en tant que communauté, en tant que contributeurs, en tant que porteurs de projets ?) reste ouverte
+## Le Mardi 21 : la thématique "tiers lieux en milieu rural"
 
-Les Samedi 25 et Dimanche 26 : Hackathon
+Thématique traitée sous la forme d'une rencontre à l'Hôtel de région, qui aura lieu en même temps qu'un atelier d'accompagnement de POP sur la question des tiers lieux. La question de la mobilisation d'acteurs des Tiers lieux (en tant qu'expert, en tant que communauté, en tant que contributeurs, en tant que porteurs de projets ?) reste ouverte
+
+## Les Samedi 25 et Dimanche 26 : Hackathon
 
 C'est un projet INS'pir 
 L’objectif principal est de faire émerger une application web donnant de la visibilité à tous les lieux ouverts innovants de la région et rendre accessible leurs offres de services aux publics.
 
 Les organisateurs cherchent à mobiliser des profils : chef de projet, acteurs de terrain, utilisateurs, développeurs, designers afin de faire émerger une application durant ce week-end (source : dossier INS'pir)
 
-Du côté Région Hauts de France
+# Du côté Région Hauts de France
 
 La région serait intéressée pour mettre en place un comité de pilotage début septembre pour coordonner le temps du 21 Septembre
 
@@ -64,15 +67,15 @@ La région serait intéressée pour mettre en place un comité de pilotage débu
 
 / l'ANIS peut par ailleurs participer contribuer directement à la préparation, l'animation, et la valorisation des suites de l'ensemble de la semaine dans son rôle de pôle interrégional de médiation numérique (notamment en intégrant cela avec le travail en cours avec l'Agence du numérique)
 
+/ La Région Hauts de France peut relayer la communication sur les Roumics ; certains événements de la semaine du numérique pourraient être intégrés comme "Roumics hors les murs"
 
+/ Il y a une exposition sur les Tiers Lieux faite à Saint Etienne dont certains éléments pourraient peut être utilisés lors des Roumics ou le Mardi 21
 
 # ​Points de vigilance relevés​
 
 Il existe déjà une communauté Tiers Lieux soutenue par l'ANIS, avec sa dynamique propre et son calendrier. L'implication de cette communauté dans des événements/actions/définition de besoins doit se faire au niveau de la communauté elle-même
 
 Il existe déjà un certain nombre d'outils de visibilité pour les initiatives innovantes; il est important d'évaluer au mieux l'existant et de continuer à vérifier la pertinence des besoins durant la préparation du hackathon
-
-:::> Comment faire passer l'info / les réflexions à la communauté
 
 
 # Calendrier 
