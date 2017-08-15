@@ -53,7 +53,7 @@ Les organisateurs cherchent à mobiliser des profils : chef de projet, acteurs d
 
 # Du côté Région Hauts de France
 
-La région serait intéressée pour mettre en place un comité de pilotage début septembre pour coordonner le temps du 21 Septembre
+La région serait intéressée pour mettre en place un comité de pilotage début septembre pour coordonner le temps du 21 Novembre
 
 # Connexions possibles
 
