@@ -1,6 +1,6 @@
 _Contexte_
 
-Hervé Foutry, adhérent de l'ANIS, organise par ailleurs pour la communauté de commune Pévèle Carembault une semaine du numérique  du 20 au 26 Novembre 2017
+Henry Foutry, adhérent de l'ANIS, organise par ailleurs pour la communauté de commune Pévèle Carembault une semaine du numérique  du 20 au 26 Novembre 2017
 
 Dans le cadre de l'ANIS, différents entretiens ont eu lieu pour explorer les convergences possibles avec d'autres démarche 
 
@@ -44,6 +44,8 @@ Les grandes lignes du programme de cette semaine (qui débute après les Roumics
 
 Thématique traitée sous la forme d'une rencontre à l'Hôtel de région, qui aura lieu en même temps qu'un atelier d'accompagnement de POP sur la question des tiers lieux. La question de la mobilisation d'acteurs des Tiers lieux (en tant qu'expert, en tant que communauté, en tant que contributeurs, en tant que porteurs de projets ?) reste ouverte
 
+occasion pour les collectifs des tiers lieux de "rencontrer" des élus et de faire passer des messages forts : pérennisation, autonomies
+
 ## Les Samedi 25 et Dimanche 26 : Hackathon
 
 C'est un projet INS'pir 
@@ -75,17 +77,16 @@ La région serait intéressée pour mettre en place un comité de pilotage débu
 
 Il existe déjà une communauté Tiers Lieux soutenue par l'ANIS, avec sa dynamique propre et son calendrier. L'implication de cette communauté dans des événements/actions/définition de besoins doit se faire au niveau de la communauté elle-même
 
+Eviter de reprendre le terme "Meet Up Tiers Lieux" si ce n'est pas un événement organisé par la communauté. 
+
 Il existe déjà un certain nombre d'outils de visibilité pour les initiatives innovantes; il est important d'évaluer au mieux l'existant et de continuer à vérifier la pertinence des besoins durant la préparation du hackathon.
 
 Les événements INS'Pir ont vocation à être des temps créatifs ouverts, mais il y a beaucoup de choses qui existent déjà, dont des solutions potentiellement ouvertes. Il est préférable de partir de l'existant plutôt que d'une page blanche, et donc de cadrer précisément le hackathon au regard des ressources disponibles dans la communauté Tiers Lieux et des objectifs.
 
 # Calendrier 
 
-* Bien identifier ce qui existe déjà & le cadre le plus pertinent pour le hackathon
+* Bien identifier ce qui existe déjà & le cadre le plus pertinent pour le hackathon ; voir comment contacter les communautés Tiers Lieux (en amont & pour l'événément)
 * Point ANIS Hackathon Mardi 22 Août
 * Comité de pilotage avec la région Hauts de France début septembre
 * Dernier délai pour répondre au devis d'organisation du Hackathon mi-septembre
 
-Remarque
-
-Cela peut être l'occasion pour les collectifs des tiers lieux de "rencontrer" des élus et de faire passer des messages forts : pérennisation, autonomies, etc. Pour avoir déjà participé aux Roumics avec CLX, j'ai remarqué que les élus sont rarement présents et donc n'entendent pas assez le discours des communautés. Pour avoir leur écoute (un peu), CLX a dû participer aux salons des maires du Nord... Bref, aller sur leur terrain des élus. L'idée de cette journée, n'est pas seulement de faire de la comm auprès des élus mais aussi de mettre en avant les collectifs autour des tiers lieux et de partager la somme des expériences des tiers lieux existants, peut-être faire naître des nouveaux collectifs sur des territoires dont les représentants seront présents. Comme Julien l'a bien exprimé lors de notre rencontre, nous (Région et CC Pévèle Carembault) manquons de visibilité sur les Tiers Lieux ne serait-ce que pour les contacter.
