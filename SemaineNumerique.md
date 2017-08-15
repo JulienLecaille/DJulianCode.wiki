@@ -81,8 +81,11 @@ Les événements INS'Pir ont vocation à être des temps créatifs ouverts, mais
 
 # Calendrier 
 
+* Bien identifier ce qui existe déjà & le cadre le plus pertinent pour le hackathon
 * Point ANIS Hackathon Mardi 22 Août
 * Comité de pilotage avec la région Hauts de France début septembre
 * Dernier délai pour répondre au devis d'organisation du Hackathon mi-septembre
 
+Remarque
 
+Cela peut être l'occasion pour les collectifs des tiers lieux de "rencontrer" des élus et de faire passer des messages forts : pérennisation, autonomies, etc. Pour avoir déjà participé aux Roumics avec CLX, j'ai remarqué que les élus sont rarement présents et donc n'entendent pas assez le discours des communautés. Pour avoir leur écoute (un peu), CLX a dû participer aux salons des maires du Nord... Bref, aller sur leur terrain des élus. L'idée de cette journée, n'est pas seulement de faire de la comm auprès des élus mais aussi de mettre en avant les collectifs autour des tiers lieux et de partager la somme des expériences des tiers lieux existants, peut-être faire naître des nouveaux collectifs sur des territoires dont les représentants seront présents. Comme Julien l'a bien exprimé lors de notre rencontre, nous (Région et CC Pévèle Carembault) manquons de visibilité sur les Tiers Lieux ne serait-ce que pour les contacter.
