@@ -1,11 +1,15 @@
+_Contexte_
 
+Hervé Foutry, adhérent de l'ANIS, organise par ailleurs pour la communauté de commune Pévèle Carembault une semaine du numérique  du 20 au 26 Novembre 2017
+
+Dans le cadre de l'ANIS, différents entretiens ont eu lieu pour explorer les convergences possibles avec d'autres démarche 
+
+# Sources
 
 1/ Rencontre au Centre de ressources numériques à Templeuve le 13 Juillet
 Présents : Hervé Foutry, Julien Lecaille, Christian Mahieu, Frédéric Gautier
 
 2/ Entretien sur Appear.in le 31 Juillet avec la région : Hervé Foutry, Julien Lecaille, Virginie Dupays
-
--> Création d'un comité de pilotage
 
 3/ Echanges téléphoniques le 8 Août avec Hervé Foutry, Julien Lecaille & Simon Sarazin
 
@@ -44,6 +48,9 @@ L’objectif principal est de faire émerger une application web donnant de la v
 
 Les organisateurs cherchent à mobiliser des profils : chef de projet, acteurs de terrain, utilisateurs, développeurs, designers afin de faire émerger une application durant ce week-end (source : dossier INS'pir)
 
+Du côté Région Hauts de France
+
+La région serait intéressée pour mettre en place un comité de pilotage début septembre pour coordonner le temps du 21 Septembre
 
 # Connexions possibles
 
