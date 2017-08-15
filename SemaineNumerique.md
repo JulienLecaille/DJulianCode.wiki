@@ -1,6 +1,6 @@
 _Contexte_
 
-Henry Foutry, adhérent de l'ANIS, organise par ailleurs pour la communauté de commune Pévèle Carembault une semaine du numérique  du 20 au 26 Novembre 2017
+Henry Foutry, adhérent de l'ANIS et Frédéric Gautier (CLX) organisent pour la communauté de commune Pévèle Carembault une semaine du numérique du 20 au 26 Novembre 2017
 
 Dans le cadre de l'ANIS, différents entretiens ont eu lieu pour explorer les convergences possibles avec d'autres démarche 
 
@@ -56,6 +56,10 @@ Les organisateurs cherchent à mobiliser des profils : chef de projet, acteurs d
 # Du côté Région Hauts de France
 
 La région serait intéressée pour mettre en place un comité de pilotage début septembre pour coordonner le temps du 21 Novembre
+
+La région a délibéré autour d'un soutien aux "Tiers Lieux du Numérique" http://www.hautsdefrance.fr/tiers-lieux-numeriques/ et soutiendra un lieu par intercommunalité (ou réseau de lieu)
+
+![](http://www.hautsdefrance.fr/app/uploads/2017/05/Infographie-Tiers-Lieux-du-Numerique-mai-2017.jpg)
 
 # Connexions possibles
 
