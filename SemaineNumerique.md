@@ -7,7 +7,7 @@ Dans le cadre de l'ANIS, différents entretiens ont eu lieu pour explorer les co
 # Sources
 
 1/ Rencontre au Centre de ressources numériques à Templeuve le 13 Juillet
-Présents : Hervé Foutry, Julien Lecaille, Christian Mahieu, Frédéric Gautier
+Présents : Henry Foutry, Julien Lecaille, Christian Mahieu, Frédéric Gautier
 
 2/ Entretien sur Appear.in le 31 Juillet avec la région : Hervé Foutry, Julien Lecaille, Virginie Dupays
 
