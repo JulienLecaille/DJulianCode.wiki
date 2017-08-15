@@ -1,8 +1,8 @@
 _Contexte_
 
-Henry Foutry, adhérent de l'ANIS et Frédéric Gautier (CLX) organisent pour la communauté de commune Pévèle Carembault une semaine du numérique du 20 au 26 Novembre 2017
+Henry Foutry, adhérent de l'ANIS et Frédéric Gautier (CLX) organisent pour la communauté de commune Pévèle-Carembault une semaine du numérique du 20 au 26 Novembre 2017
 
-Dans le cadre de l'ANIS, différents entretiens ont eu lieu pour explorer les convergences possibles avec d'autres démarche 
+Différents entretiens ont eu lieu pour explorer les convergences possibles avec des démarches soutenues par l'ANIS
 
 # Sources
 
@@ -61,21 +61,23 @@ La région a délibéré autour d'un soutien aux "Tiers Lieux du Numérique" htt
 
 ![](http://www.hautsdefrance.fr/app/uploads/2017/05/Infographie-Tiers-Lieux-du-Numerique-mai-2017.jpg)
 
+La région Hauts de France utilisera donc cette appellation de "Tiers Lieux" sur la base des fonctions qu'elle a identifié.
+
 # Connexions possibles
 
-/ Frédéric (pour CLX), Hervé, Julien et Christian sont membres de l'ANIS et peuvent créer des temps ANIS spécifiques pour discuter au sein de l'association de cette semaine du numérique; on peut examiner ensemble un peu plus finement quelles ressources ANIS pourraient être mutualisées et sous quelles conditions
+Frédéric (pour CLX), Hervé, Julien et Christian sont membres de l'ANIS et peuvent créer des temps ANIS spécifiques pour discuter au sein de l'association de cette semaine du numérique; on peut examiner ensemble un peu plus finement quelles ressources ANIS pourraient être mutualisées et sous quelles conditions
 
-/ l'ANIS peut apporter des conseils en matière de budget contributif et de relation de réciprocité (un travail sur des "contrats de réciprocité" est d'ailleurs en cours avec POP)
+L'ANIS peut apporter des conseils en matière de budget contributif et de relation de réciprocité (un travail sur des "contrats de réciprocité" est d'ailleurs en cours avec POP : l'idée est de bien arriver à différencier les rôles de prestataire et de contributeur, mais que la prestation profite à la communauté)
 
-/ ​la semaine du numérique recherche un prestataire pour l'animation de son Hackathon ; POP a déjà fait une propositions, la procédure suppose d'obtenir 3 propositions . l'ANIS peut assurer une publicité à cette recherche de devis (un groupement d'indépendants peut fournir un devis)-> **Réponse avant mi-septembre au plus tard**
+​La semaine du numérique recherche un prestataire pour l'animation de son Hackathon ; POP a déjà fait une proposition, la procédure suppose d'obtenir 3 propositions . l'ANIS peut assurer une publicité à cette recherche de devis (un groupement d'indépendants peut fournir un devis)-> **Réponse avant mi-septembre au plus tard**
 
-/ une place peut être faite aux questions des tiers lieux en milieu rural et à la semaine du numérique lors des Roumics, sous forme de stand/ateliers
+Une place peut être faite aux questions des tiers lieux en milieu rural et à la semaine du numérique lors des Roumics, sous forme de stand/ateliers
 
-/ l'ANIS peut par ailleurs participer contribuer directement à la préparation, l'animation, et la valorisation des suites de l'ensemble de la semaine dans son rôle de pôle interrégional de médiation numérique (notamment en intégrant cela avec le travail en cours avec l'Agence du numérique)
+L'ANIS peut par ailleurs participer contribuer directement à la préparation, l'animation, et la valorisation des suites de l'ensemble de la semaine dans son rôle de pôle interrégional de médiation numérique (notamment en intégrant cela avec le travail en cours avec l'Agence du numérique)
 
-/ La Région Hauts de France peut relayer la communication sur les Roumics ; certains événements de la semaine du numérique pourraient être intégrés comme "Roumics hors les murs"
+La Région Hauts de France peut relayer la communication sur les Roumics ; certains événements de la semaine du numérique pourraient être intégrés comme "Roumics hors les murs"
 
-/ Il y a une exposition sur les Tiers Lieux faite à Saint Etienne dont certains éléments pourraient peut être utilisés lors des Roumics ou le Mardi 21
+Il y a une exposition sur les Tiers Lieux faite à Saint Etienne dont certains éléments pourraient peut être utilisés lors des Roumics ou le Mardi 21
 
 # ​Points de vigilance relevés​
 
