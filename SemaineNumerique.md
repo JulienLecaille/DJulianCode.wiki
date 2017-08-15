@@ -75,8 +75,9 @@ La région serait intéressée pour mettre en place un comité de pilotage débu
 
 Il existe déjà une communauté Tiers Lieux soutenue par l'ANIS, avec sa dynamique propre et son calendrier. L'implication de cette communauté dans des événements/actions/définition de besoins doit se faire au niveau de la communauté elle-même
 
-Il existe déjà un certain nombre d'outils de visibilité pour les initiatives innovantes; il est important d'évaluer au mieux l'existant et de continuer à vérifier la pertinence des besoins durant la préparation du hackathon
+Il existe déjà un certain nombre d'outils de visibilité pour les initiatives innovantes; il est important d'évaluer au mieux l'existant et de continuer à vérifier la pertinence des besoins durant la préparation du hackathon.
 
+Les événements INS'Pir ont vocation à être des temps créatifs ouverts, mais il y a beaucoup de choses qui existent déjà, dont des solutions potentiellement ouvertes. Il est préférable de partir de l'existant plutôt que d'une page blanche, et donc de cadrer précisément le hackathon au regard des ressources disponibles dans la communauté Tiers Lieux et des objectifs.
 
 # Calendrier 
 
