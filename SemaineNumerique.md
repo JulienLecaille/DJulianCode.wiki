@@ -1,14 +1,15 @@
 
-Rencontre au Centre de ressources numériques à Templeuve le 13 Juillet
 
+1/ Rencontre au Centre de ressources numériques à Templeuve le 13 Juillet
 Présents : Hervé Foutry, Julien Lecaille, Christian Mahieu, Frédéric Gautier
 
-+ Entretien avec la région
+2/ Entretien sur Appear.in le 31 Juillet avec la région : Hervé Foutry, Julien Lecaille, Virginie Dupays
+
 -> Création d'un comité de pilotage
 
-+ Echanges téléphoniques le 8 Août avec Hervé Foutry, Julien Lecaille & Simon Sarazin
+3/ Echanges téléphoniques le 8 Août avec Hervé Foutry, Julien Lecaille & Simon Sarazin
 
-Du côté ANIS
+# Du côté ANIS
 
 L'association ANIS est un pied de réseau qui soutient différent collectifs - en particulier un collectif des tiers lieux de la région - mais ne se substitue pas aux communautés, ne parle pas en leur nom et n'engage jamais aucune communauté à quoi que ce soit. L'implication des collectifs se discute au sein des collectifs eux-mêmes
 
@@ -20,7 +21,7 @@ Le temps contributif de l'ANIS est un temps plutôt dédié à la gestion de l'a
 
 Les Roumics des 17-18 Novembre sont un temps important pour ANIS qui va mobiliser beaucoup d'énergie et d'implication contributive
 
-Du côté Semaine du Numérique Pévèle Carembault
+# Du côté Semaine du Numérique Pévèle Carembault
 
 
 Cette semaine est une initiative de la Communauté de communes Pévèle Carembault avec le soutien de la Région
@@ -44,7 +45,7 @@ L’objectif principal est de faire émerger une application web donnant de la v
 Les organisateurs cherchent à mobiliser des profils : chef de projet, acteurs de terrain, utilisateurs, développeurs, designers afin de faire émerger une application durant ce week-end (source : dossier INS'pir)
 
 
-Connexions possibles
+# Connexions possibles
 
 / Frédéric (pour CLX), Hervé, Julien et Christian sont membres de l'ANIS et peuvent créer des temps ANIS spécifiques pour discuter au sein de l'association de cette semaine du numérique; on peut examiner ensemble un peu plus finement quelles ressources ANIS pourraient être mutualisées et sous quelles conditions
 
@@ -60,14 +61,14 @@ Connexions possibles
 
 
 
-​Points de vigilance relevés​
+# ​Points de vigilance relevés​
 
 Il existe déjà une communauté Tiers Lieux soutenue par l'ANIS, avec sa dynamique propre et son calendrier. L'implication de cette communauté dans des événements/actions/définition de besoins doit se faire au niveau de la communauté elle-même
 
 Il existe déjà un certain nombre d'outils de visibilité pour les initiatives innovantes; il est important d'évaluer au mieux l'existant et de continuer à vérifier la pertinence des besoins durant la préparation du hackathon
 
 
-Point ANIS Hackathon Mardi 22 Août
+# Point ANIS Hackathon Mardi 22 Août
 
 :::> Comment faire passer l'info / les réflexions à la communauté
 
