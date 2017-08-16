@@ -2,6 +2,8 @@ _Contexte_
 
 Henry Foutry, adhérent de l'ANIS et Frédéric Gautier (CLX) organisent pour la communauté de commune Pévèle-Carembault une semaine du numérique du 20 au 26 Novembre 2017
 
+L'association ANIS soutient une communauté des Tiers Lieux
+
 Différents entretiens ont eu lieu pour explorer les convergences possibles avec des démarches soutenues par l'ANIS
 
 # Sources
@@ -12,6 +14,8 @@ Présents : Henry Foutry, Julien Lecaille, Christian Mahieu, Frédéric Gautier
 2/ Entretien sur Appear.in le 31 Juillet avec la région : Hervé Foutry, Julien Lecaille, Virginie Dupays
 
 3/ Echanges téléphoniques le 8 Août avec Hervé Foutry, Julien Lecaille & Simon Sarazin
+
+4/ Réunion de travail le 16 Août à Roubaix avec Simon Sarazin, Marion Rousseaux, Julien Lecaille
 
 # Du côté ANIS
 
@@ -26,6 +30,21 @@ Le temps contributif de l'ANIS est un temps plutôt dédié à la gestion de l'a
 Les Roumics des 17-18 Novembre sont un temps important pour ANIS qui va mobiliser beaucoup d'énergie et d'implication contributive
 
 Une fois qu'on aura échangé sur les enjeux au sein de l'association, il faudra transmettre de manière efficace au sein de la communauté Tiers Lieux elle même...
+
+# Du côté de la communauté des Tiers Lieux
+
+La communauté est visible içi : http://hauts.tiers-lieux.org/ & sur la liste de discussion : http://hauts.tiers-lieux.org/discussions/
+
+La communauté organise régulièrement des Meet Up Tiers Lieux qui sont coordonnés par Marion Rousseaux & Florent Dutrieux
+
+Pour autant, la communauté est encore en réflexion quand à son identité propre
+
+Au sujet des **outils de réservation pour les Tiers Lieux** voir les outils déjà existants
+
+http://wiki.lescommuns.org/wiki/Outil_de_r%C3%A9servation_pour_les_tiers_lieux
+
+http://wiki.lescommuns.org/wiki/Comparatif_des_solutions_pour_les_tiers_lieux
+
 
 # Du côté Semaine du Numérique Pévèle Carembault
 
