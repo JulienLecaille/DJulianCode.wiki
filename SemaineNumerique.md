@@ -92,7 +92,7 @@ L'ANIS peut apporter des conseils en matière de budget contributif et de relati
 
 Une place peut être faite aux questions des tiers lieux en milieu rural et à la semaine du numérique lors des Roumics, sous forme de stand/ateliers
 
-L'ANIS peut par ailleurs participer contribuer directement à la préparation, l'animation, et la valorisation des suites de l'ensemble de la semaine dans son rôle de pôle interrégional de médiation numérique (notamment en intégrant cela avec le travail en cours avec l'Agence du numérique)
+L'ANIS peut par ailleurs contribuer directement à la préparation, l'animation, et la valorisation des suites de l'ensemble de la semaine dans son rôle de pôle interrégional de médiation numérique (notamment en intégrant cela avec le travail en cours avec l'Agence du numérique)
 
 La Région Hauts de France peut relayer la communication sur les Roumics ; certains événements de la semaine du numérique pourraient être intégrés comme "Roumics hors les murs"
 
