@@ -80,7 +80,7 @@ La région a délibéré autour d'un soutien aux "Tiers Lieux du Numérique" htt
 
 ![](http://www.hautsdefrance.fr/app/uploads/2017/05/Infographie-Tiers-Lieux-du-Numerique-mai-2017.jpg)
 
-La région Hauts de France utilisera donc cette appellation de "Tiers Lieux" sur la base des fonctions qu'elle a identifié.
+La région Hauts de France utilisera donc cette appellation de "Tiers Lieux du Numérique" sur la base des fonctions qu'elle a identifié.
 
 # Connexions possibles
 
