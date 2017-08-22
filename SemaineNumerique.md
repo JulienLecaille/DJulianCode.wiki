@@ -11,9 +11,9 @@ Différents entretiens ont eu lieu pour explorer les convergences possibles avec
 1/ Rencontre au Centre de ressources numériques à Templeuve le 13 Juillet
 Présents : Henry Foutry, Julien Lecaille, Christian Mahieu, Frédéric Gautier
 
-2/ Entretien sur Appear.in le 31 Juillet avec la région : Hervé Foutry, Julien Lecaille, Virginie Dupays
+2/ Entretien sur Appear.in le 31 Juillet avec la région : Henry Foutry, Julien Lecaille, Virginie Dupays
 
-3/ Echanges téléphoniques le 8 Août avec Hervé Foutry, Julien Lecaille & Simon Sarazin
+3/ Echanges téléphoniques le 8 Août avec Henry Foutry, Julien Lecaille & Simon Sarazin
 
 4/ Réunion de travail le 16 Août à Roubaix avec Simon Sarazin, Marion Rousseaux, Julien Lecaille
 
@@ -52,10 +52,11 @@ Cette semaine est une initiative de la Communauté de communes Pévèle Carembau
 
 Les grandes lignes du programme de cette semaine (qui débute après les Roumics)
 
-* Lundi 20 : Modernisation de l'action publique / Sécurité
-* Mardi 21 : Rencontre Tiers lieux en milieu rural (au siège de Région)
-* Mercredi 22 : Digitalisation des services
-* Jeudi 23  & Vendredi 24 : la transition dans les écoles
+* Lundi 20 : Modernisation de l'action publique / Sécurité et sauvegarde des données
+* Mardi 21 : Rencontre Tiers lieux : Émergence de lieux innovants en milieu rural (au siège de Région)
+* Mercredi 22 : Digitalisation des entreprises
+* Jeudi 23  & Vendredi 24 : Utilisation des nouvelles technologies et du numérique dans la pédagogie
+* Jeudi 23 : Soirée Nothing to hide + débat
 * Samedi 25 & Dimanche 26 : Hackathon (Lycée de Genech) 
 
 
@@ -84,7 +85,7 @@ La région Hauts de France utilisera donc cette appellation de "Tiers Lieux du N
 
 # Connexions possibles
 
-Frédéric (pour CLX), Hervé, Julien et Christian sont membres de l'ANIS et peuvent créer des temps ANIS spécifiques pour discuter au sein de l'association de cette semaine du numérique; on peut examiner ensemble un peu plus finement quelles ressources ANIS pourraient être mutualisées et sous quelles conditions
+Frédéric (pour CLX), Henry, Julien et Christian sont membres de l'ANIS et peuvent créer des temps ANIS spécifiques pour discuter au sein de l'association de cette semaine du numérique; on peut examiner ensemble un peu plus finement quelles ressources ANIS pourraient être mutualisées et sous quelles conditions
 
 L'ANIS peut apporter des conseils en matière de budget contributif et de relation de réciprocité (un travail sur des "contrats de réciprocité" est d'ailleurs en cours avec POP : l'idée est de bien arriver à différencier les rôles de prestataire et de contributeur, mais que la prestation profite à la communauté)
 
