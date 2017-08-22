@@ -53,7 +53,7 @@ Cette semaine est une initiative de la Communauté de communes Pévèle Carembau
 Les grandes lignes du programme de cette semaine (qui débute après les Roumics)
 
 * Lundi 20 : Modernisation de l'action publique / Sécurité
-* Mardi 21 : Tiers lieux en milieu rural (au siège de Région)
+* Mardi 21 : Rencontre Tiers lieux en milieu rural (au siège de Région)
 * Mercredi 22 : Digitalisation des services
 * Jeudi 23  & Vendredi 24 : la transition dans les écoles
 * Samedi 25 & Dimanche 26 : Hackathon (Lycée de Genech) 
